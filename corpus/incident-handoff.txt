@@ -1,0 +1,3 @@
+Check whether the staging dashboard loads.
+
+Add the result to the test ticket.
