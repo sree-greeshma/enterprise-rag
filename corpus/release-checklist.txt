@@ -1,0 +1,3 @@
+Create a release ticket with test evidence and a rollback plan.
+
+The release coordinator records the approval in the ticket.

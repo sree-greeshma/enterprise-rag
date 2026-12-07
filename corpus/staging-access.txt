@@ -1,0 +1,3 @@
+Request staging access through the service desk. Include your team and ticket ID.
+
+The staging access owner reviews each request before provisioning.
